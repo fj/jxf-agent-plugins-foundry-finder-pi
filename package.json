@@ -1,6 +1,6 @@
 {
   "name": "foundry-finder",
-  "version": "0.1.20261116231134",
+  "version": "0.1.20261202055230",
   "description": "Discovers Azure AI Foundry deployments and Vertex AI Gemini models at startup and registers them as pi models.",
   "author": {
     "name": "John Feminella"
